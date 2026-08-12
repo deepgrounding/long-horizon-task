@@ -4,7 +4,7 @@ Corpus, classification/figure scripts, and manuscript source for:
 
 > Mingguang Chen, Licheng Wang, Bo Qu. **"The Horizon Gap: Planning, Memory,
 > Execution, Training, and Evaluation for Long-Horizon LLM Agents."** 2026.
-> arXiv: *submitted, ID pending — this line will be updated once assigned.*
+> arXiv:[2608.06663](https://arxiv.org/abs/2608.06663)
 
 **One-line summary.** Frontier LLMs solve single-step reasoning problems well
 above human research-contribution level, yet fail in agent loops asked to
@@ -95,15 +95,13 @@ python3 scripts/build_latex.py   # Overleaf/arXiv LaTeX project
 
 ## Citation
 
-The arXiv ID is pending; this entry will be updated once assigned. Cite by
-title/authors in the meantime:
-
 ```bibtex
 @article{chen2026horizongap,
   title   = {The Horizon Gap: Planning, Memory, Execution, Training, and Evaluation for Long-Horizon LLM Agents},
   author  = {Chen, Mingguang and Wang, Licheng and Qu, Bo},
   year    = {2026},
-  journal = {arXiv preprint (ID pending)}
+  journal = {arXiv preprint arXiv:2608.06663},
+  url     = {https://arxiv.org/abs/2608.06663}
 }
 ```
 
